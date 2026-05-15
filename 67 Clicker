@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slang 67 Clicker Game</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; }
+        #clicker { font-size: 2em; padding: 20px; cursor: pointer; }
+        #score { font-size: 1.5em; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Slang 67 Clicker Game</h1>
+    <div id="clicker">Click Me!</div>
+    <div id="score">Score: 0</div>
+
+    <script>
+        let score = 0;
+        const clicker = document.getElementById('clicker');
+        const scoreDisplay = document.getElementById('score');
+
+        clicker.addEventListener('click', () => {
+            score++;
+            scoreDisplay.textContent = `Score: ${score}`;
+        });
+    </script>
+</body>
+</html>
